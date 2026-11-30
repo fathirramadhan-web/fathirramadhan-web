@@ -16,7 +16,7 @@
 
 I build AI-powered products, autonomous agent systems, and fast offline-first software, then ship them as real, production-grade applications. My main focus as an **AI Engineer** is **agent orchestration & production AI workflows** — turning language-model capabilities into reliable tools through structured output, MCP servers, multi-provider fallback, and strict validation.
 
-My work spans three connected areas: **applied AI & ML** (Hermes Agent orchestration, Playwright/CDP browser automation, legal RAG over 340+ Indonesian statutes, in-browser Whisper transcription, and tuned tabular ML pipelines with SHAP explainability), **full-stack web engineering** (Next.js, React, FastAPI, Laravel, Supabase, PostgreSQL), and **systems / native apps** (**Rust** backends and cores with Tauri 2 and Flutter FFI).
+My work spans three connected areas: **applied AI & ML** (Hermes Agent orchestration, Playwright/CDP browser automation, legal RAG over 340+ Indonesian statutes, in-browser Whisper transcription, and tuned tabular ML pipelines with SHAP explainability), **full-stack web engineering** (Next.js, React, FastAPI, Laravel, Supabase, PostgreSQL), and **systems / native apps** (**Rust** backends and cores with Tauri 2, Flutter FFI, and Android native bridges).
 
 I care about reliability by design — fallback strategies, offline-first execution, validation at every trust boundary, and verification before output. A model is only useful once it runs inside a real system: an API, a local core, a database, or a desktop/mobile workflow.
 
@@ -31,7 +31,7 @@ I am a recent Informatics Engineering graduate from **Telkom University Purwoker
 ```
 AI Engineer          → Structured output, prompt design, multi-provider fallback, MCP servers
 Autonomous Agents    → Hermes Agent orchestration, Playwright + CDP automation, recovery loops
-Systems & Native     → Rust (Tauri 2, russh, Axum), Flutter + Rust FFI, offline-first SQLite apps
+Systems & Native     → Rust (Tauri 2, Axum, russh, FFI), Flutter + Rust FFI, Android (Kotlin/JNI), SQLite
 RAG & Retrieval      → Hybrid retrieval (semantic + BM25), local embeddings, grounded generation
 Machine Learning     → Tabular ML, imbalance handling, Optuna tuning, SHAP explainability, Streamlit
 Full-Stack Web       → Next.js (App Router), React, TypeScript, FastAPI, Laravel, Supabase, PostgreSQL
@@ -41,11 +41,13 @@ Deployment & QA      → Docker, Vercel, GitHub Actions, Postman API testing, Pl
 **Shipping / recently shipped**
 
 ```
+Unscroll         — Offline Android doomscroll blocker (Rust FFI, Flutter, Kotlin AccessibilityService)
+Pdfin            — Offline PDF & image studio with 30 tools (Rust Axum + Android WebView/JNI)
+VERA             — Offline-first vehicle assistant + Motto AI (Flutter, Rust SQLite FFI, ML Kit OCR)
+Sepurku          — Indonesian railway route & schedule app (Flutter + Rust core via FFI)
 RINA             — Cross-platform SSH client (Rust, Tauri 2, React, encrypted vault, SFTP)
 MIRA             — Offline-first Windows app turning docs, OCR & audio into clean Markdown
 DEWI             — Zero-watermark Playwright + CDP demo recorder with offline voice-over
-Sepurku          — Indonesian railway route & schedule app (Flutter + Rust core via FFI)
-VERA             — Offline-first vehicle expense & reminder assistant (Flutter + Rust)
 Clipperin        — Local AI video clipper & downloader (FastAPI, Whisper, FFmpeg, MCP)
 SubLive          — Client-side PWA subtitle generator running Whisper directly in the browser
 Frenbot          — Smartfren account manager via Telegram Bot, terminal CLI & MCP server
@@ -53,8 +55,6 @@ FindMyJob        — CV-driven job discovery & Google Sheets pipeline automation
 ML Lab Suite     — Fraud detection, Jakarta house price & telco churn (Optuna, XGBoost, Streamlit)
 TanyaNusa        — Indonesian legal RAG over 340+ statutes with hybrid retrieval
 Latview/Gaskarir — AI career platform: CV builder, mock interview, assessment, tracker
-browser-qa-agent — AI agent for exploratory browser QA with screenshot evidence
-SIMASET          — Government asset management system (Laravel 10, MySQL)
 ```
 
 ## Technical Maturity
@@ -65,10 +65,10 @@ Python · TypeScript · Rust · Next.js · React · Machine Learning (Scikit-lea
 
 APPLIED
 AI Engineer · Hermes Agent · RAG (Hybrid Retrieval) · Autonomous Agents · MCP Servers
-FastAPI · Tauri 2 · Flutter / Dart · Laravel · Supabase · PostgreSQL · SQLite · Playwright · FFmpeg
+FastAPI · Tauri 2 · Flutter / Dart · Kotlin (Android) · Laravel · Supabase · PostgreSQL · SQLite · Playwright · FFmpeg
 
 DEVELOPING
-Rust FFI & cross-platform mobile cores · Optuna & ML serving · Vector infrastructure · Agent orchestration
+Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructure · Agent orchestration
 ```
 
 ## Featured Projects
@@ -77,10 +77,12 @@ Rust FFI & cross-platform mobile cores · Optuna & ML serving · Vector infrastr
 
 | Project | Description | Stack |
 |---|---|---|
+| **[Unscroll](https://github.com/fathirramadhan-web/unscroll)** | 100% offline Android doomscroll blocker detecting short-form video feeds (Reels, TikTok, Shorts, X) with on-device SHA-256 deduplication, mood engine, check-in, and hard-block modes. | Rust (FFI) · Flutter · Riverpod · Kotlin (AccessibilityService) |
+| **[Pdfin](https://github.com/fathirramadhan-web/Pdfin)** | Offline PDF & image studio for Android and desktop web featuring 30 integrated tools (merge, split, compress, edit, sign, OCR, Office/MD conversion), built-in viewer, and IndexedDB vault. | Rust (Axum, Tokio, lopdf, hayro) · Android WebView/JNI · JavaScript |
+| **[VERA](https://github.com/fathirramadhan-web/vera)** | Offline-first vehicle expense, maintenance & reminder assistant with receipt/QR OCR, local + optional OpenRouter `:free` AI assistant (Motto), and ZIP/CSV backup. | Flutter · Dart · Rust (SQLite FFI) · ML Kit OCR |
 | **[RINA](https://github.com/fathirramadhan-web/rina)** | Cross-platform desktop SSH client with multi-tab PTY terminal, SFTP, encrypted credential vault, and optional E2E self-hosted sync server. | Rust · Tauri 2 · russh · Axum · SQLite · React 19 · TypeScript · xterm.js |
 | **[MIRA](https://github.com/fathirramadhan-web/MIRA)** | Free, offline-first Windows desktop app turning PDFs, Office docs, scans (bundled Tesseract OCR), audio, and YouTube links into editable Markdown and mind maps. | Python · MarkItDown · Tesseract OCR · Docling · PyInstaller |
 | **Sepurku** | Indonesian intercity railway route planner and departure board backed by GAPEKA 2026 schedules and a native Rust core via FFI. | Flutter · Dart · Rust (FFI) |
-| **VERA** | Offline-first vehicle expense, maintenance, and reminder assistant powered by a local Rust + SQLite domain core. | Flutter · Dart · Rust · SQLite |
 
 **AI Engineer & Machine Learning**
 
@@ -122,7 +124,7 @@ Rust FFI & cross-platform mobile cores · Optuna & ML serving · Vector infrastr
 **Programming**
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,php,dart,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,rust,kotlin,php,dart,mysql&theme=dark" />
 </a>
 
 **Backend, Desktop & Mobile**
