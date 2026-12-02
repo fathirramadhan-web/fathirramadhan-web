@@ -44,6 +44,7 @@ Deployment & QA      → Docker, Vercel, GitHub Actions, Postman API testing, Pl
 Unscroll         — Offline Android doomscroll blocker (Rust FFI, Flutter, Kotlin AccessibilityService)
 Pdfin            — Offline PDF & image studio with 30 tools (Rust Axum + Android WebView/JNI)
 VERA             — Offline-first vehicle assistant + Motto AI (Flutter, Rust SQLite FFI, ML Kit OCR)
+AVIA             — Affiliate video intelligence & Remotion 9:16 studio (Rust Axum, PostgreSQL)
 Sepurku          — Indonesian railway route & schedule app (Flutter + Rust core via FFI)
 RINA             — Cross-platform SSH client (Rust, Tauri 2, React, encrypted vault, SFTP)
 MIRA             — Offline-first Windows app turning docs, OCR & audio into clean Markdown
@@ -82,12 +83,13 @@ Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructur
 | **[VERA](https://github.com/fathirramadhan-web/vera)** | Offline-first vehicle expense, maintenance & reminder assistant with receipt/QR OCR, local + optional OpenRouter `:free` AI assistant (Motto), and ZIP/CSV backup. | Flutter · Dart · Rust (SQLite FFI) · ML Kit OCR |
 | **[RINA](https://github.com/fathirramadhan-web/rina)** | Cross-platform desktop SSH client with multi-tab PTY terminal, SFTP, encrypted credential vault, and optional E2E self-hosted sync server. | Rust · Tauri 2 · russh · Axum · SQLite · React 19 · TypeScript · xterm.js |
 | **[MIRA](https://github.com/fathirramadhan-web/MIRA)** | Free, offline-first Windows desktop app turning PDFs, Office docs, scans (bundled Tesseract OCR), audio, and YouTube links into editable Markdown and mind maps. | Python · MarkItDown · Tesseract OCR · Docling · PyInstaller |
-| **Sepurku** | Indonesian intercity railway route planner and departure board backed by GAPEKA 2026 schedules and a native Rust core via FFI. | Flutter · Dart · Rust (FFI) |
+| **[Sepurku](https://github.com/fathirramadhan-web/Sepurku)** | Indonesian intercity railway route planner and departure board backed by GAPEKA 2026 schedules and a native Rust core via FFI. | Flutter · Dart · Rust (FFI) |
 
 **AI Engineer & Machine Learning**
 
 | Project | Description | Stack |
 |---|---|---|
+| **[AVIA](https://github.com/fathirramadhan-web/avia)** | AI affiliate video intelligence & production studio automating 15-point product research, script generation, Indonesian TTS, and modular 9:16 video rendering with human-in-the-loop approval. | Rust (Axum, Tokio, SQLx) · PostgreSQL · Remotion v4 · FFmpeg · OpenRouter / Gemini |
 | **[Clipperin](https://github.com/fathirramadhan-web/clipperin)** | Local AI video clipping studio & media downloader for YouTube, Reels, and TikTok with Whisper transcription, LLM moment ranking, auto-subtitles, and an MCP server. | Python · FastAPI · Whisper · OpenAI / Gemini · FFmpeg · yt-dlp · MCP |
 | **[SubLive](https://github.com/fathirramadhan-web/SubLive)** | Client-side progressive web app that generates `.srt` subtitles from video files or browser tab audio directly on-device via Web Workers — zero backend, zero API key. | JavaScript · PWA · Whisper (transformers.js) · Web Workers |
 | **Latview / Gaskarir** | AI career platform: CV builder, mock interview with text-to-speech, skill assessment, and application tracking with multi-provider LLM fallback and Zod-validated API routes. | Next.js 16 · React 19 · TypeScript · Supabase · Gemini · OpenAI · Zod |
@@ -184,8 +186,8 @@ Fathir Hidayah Ramadhan · Informatics Engineering, Telkom University Purwokerto
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=fathirramadhan-web&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=7C3AED&text_color=c9d1d9)
+![GitHub stats](assets/github-stats.svg)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fathirramadhan-web&layout=compact&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=c9d1d9)
+![Top languages](assets/top-langs.svg)
 
 ![Pac-Man contribution graph](https://raw.githubusercontent.com/fathirramadhan-web/fathirramadhan-web/refs/heads/output/pacman-contribution-graph.svg)
