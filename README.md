@@ -41,6 +41,7 @@ Deployment & QA      → Docker, Vercel, GitHub Actions, Postman API testing, Pl
 **Shipping / recently shipped**
 
 ```
+Moneyku          — Offline personal, couple & business finance app + Moku AI (Flutter + Rust FFI)
 Unscroll         — Offline Android doomscroll blocker (Rust FFI, Flutter, Kotlin AccessibilityService)
 Pdfin            — Offline PDF & image studio with 30 tools (Rust Axum + Android WebView/JNI)
 VERA             — Offline-first vehicle assistant + Motto AI (Flutter, Rust SQLite FFI, ML Kit OCR)
@@ -78,6 +79,7 @@ Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructur
 
 | Project | Description | Stack |
 |---|---|---|
+| **[Moneyku](https://github.com/fathirramadhan-web/Moneyku)** | Offline-first cross-platform finance tracker for personal, couple, and business workspaces with 5-tab reports, receipt OCR text parsing, streaks/badges, and offline Moku AI. | Flutter · Dart · Rust (FFI) |
 | **[Unscroll](https://github.com/fathirramadhan-web/unscroll)** | 100% offline Android doomscroll blocker detecting short-form video feeds (Reels, TikTok, Shorts, X) with on-device SHA-256 deduplication, mood engine, check-in, and hard-block modes. | Rust (FFI) · Flutter · Riverpod · Kotlin (AccessibilityService) |
 | **[Pdfin](https://github.com/fathirramadhan-web/Pdfin)** | Offline PDF & image studio for Android and desktop web featuring 30 integrated tools (merge, split, compress, edit, sign, OCR, Office/MD conversion), built-in viewer, and IndexedDB vault. | Rust (Axum, Tokio, lopdf, hayro) · Android WebView/JNI · JavaScript |
 | **[VERA](https://github.com/fathirramadhan-web/vera)** | Offline-first vehicle expense, maintenance & reminder assistant with receipt/QR OCR, local + optional OpenRouter `:free` AI assistant (Motto), and ZIP/CSV backup. | Flutter · Dart · Rust (SQLite FFI) · ML Kit OCR |
