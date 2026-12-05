@@ -41,12 +41,13 @@ Deployment & QA      → Docker, Vercel, GitHub Actions, Postman API testing, Pl
 **Shipping / recently shipped**
 
 ```
+Rameen           — Offline Japanese & JLPT (N5–N1) mastery app + AI roleplay (Flutter + Rust FFI)
 Moneyku          — Offline personal, couple & business finance app + Moku AI (Flutter + Rust FFI)
 Unscroll         — Offline Android doomscroll blocker (Rust FFI, Flutter, Kotlin AccessibilityService)
 Pdfin            — Offline PDF & image studio with 30 tools (Rust Axum + Android WebView/JNI)
 VERA             — Offline-first vehicle assistant + Motto AI (Flutter, Rust SQLite FFI, ML Kit OCR)
 AVIA             — Affiliate video intelligence & Remotion 9:16 studio (Rust Axum, PostgreSQL)
-Sepurku          — Indonesian railway route & schedule app (Flutter + Rust core via FFI)
+Sepurku          — KRL Commuter Line & GAPEKA 2026 rail assistant + Anti-Bablas GPS alerts (Flutter + Rust)
 RINA             — Cross-platform SSH client (Rust, Tauri 2, React, encrypted vault, SFTP)
 MIRA             — Offline-first Windows app turning docs, OCR & audio into clean Markdown
 DEWI             — Zero-watermark Playwright + CDP demo recorder with offline voice-over
@@ -79,13 +80,14 @@ Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructur
 
 | Project | Description | Stack |
 |---|---|---|
+| **[Rameen](https://github.com/fathirramadhan-web/Rameen)** | Offline-first Japanese & JLPT (N5–N1) mastery app featuring Rust SM-2 spaced repetition, cross-script fuzzy search, 180-point mock exams, arcade games, and AI roleplay tutor (offline Rust evaluator + Gemini). | Flutter · Dart · Rust (FFI) · Gemini |
 | **[Moneyku](https://github.com/fathirramadhan-web/Moneyku)** | Offline-first cross-platform finance tracker for personal, couple, and business workspaces with 5-tab reports, receipt OCR text parsing, streaks/badges, and offline Moku AI. | Flutter · Dart · Rust (FFI) |
 | **[Unscroll](https://github.com/fathirramadhan-web/unscroll)** | 100% offline Android doomscroll blocker detecting short-form video feeds (Reels, TikTok, Shorts, X) with on-device SHA-256 deduplication, mood engine, check-in, and hard-block modes. | Rust (FFI) · Flutter · Riverpod · Kotlin (AccessibilityService) |
 | **[Pdfin](https://github.com/fathirramadhan-web/Pdfin)** | Offline PDF & image studio for Android and desktop web featuring 30 integrated tools (merge, split, compress, edit, sign, OCR, Office/MD conversion), built-in viewer, and IndexedDB vault. | Rust (Axum, Tokio, lopdf, hayro) · Android WebView/JNI · JavaScript |
 | **[VERA](https://github.com/fathirramadhan-web/vera)** | Offline-first vehicle expense, maintenance & reminder assistant with receipt/QR OCR, local + optional OpenRouter `:free` AI assistant (Motto), and ZIP/CSV backup. | Flutter · Dart · Rust (SQLite FFI) · ML Kit OCR |
 | **[RINA](https://github.com/fathirramadhan-web/rina)** | Cross-platform desktop SSH client with multi-tab PTY terminal, SFTP, encrypted credential vault, and optional E2E self-hosted sync server. | Rust · Tauri 2 · russh · Axum · SQLite · React 19 · TypeScript · xterm.js |
 | **[MIRA](https://github.com/fathirramadhan-web/MIRA)** | Free, offline-first Windows desktop app turning PDFs, Office docs, scans (bundled Tesseract OCR), audio, and YouTube links into editable Markdown and mind maps. | Python · MarkItDown · Tesseract OCR · Docling · PyInstaller |
-| **[Sepurku](https://github.com/fathirramadhan-web/Sepurku)** | Indonesian intercity railway route planner and departure board backed by GAPEKA 2026 schedules and a native Rust core via FFI. | Flutter · Dart · Rust (FFI) |
+| **[Sepurku](https://github.com/fathirramadhan-web/Sepurku)** | Indonesian rail travel assistant for KRL Commuter Line & Intercity GAPEKA 2026 featuring route ranking, interactive maps, GPS *Anti-Bablas* arrival alerts (TTS/notifications), and a native Rust FFI core. | Flutter · Dart · Rust (FFI) · Supabase |
 
 **AI Engineer & Machine Learning**
 
