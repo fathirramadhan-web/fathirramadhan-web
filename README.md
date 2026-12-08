@@ -1,8 +1,8 @@
 # Fathir Hidayah Ramadhan
 
-**AI Engineer • Rust & Flutter Systems • QA Automation • Full-Stack Development**
+**AI Engineer • Software Engineer • QA Automation**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=820&lines=Building+AI-powered+products+that+ship.;AI+engineering%2C+RAG%2C+and+autonomous+agents.;Rust+native+cores%2C+Flutter+apps%2C+and+QA+automation.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=820&lines=AI+Engineer%3A+LLM+systems%2C+RAG%2C+and+autonomous+agents.;Software+Engineer%3A+Rust+FFI%2C+Flutter%2C+and+full-stack+web.;QA+Automation%3A+Appium+2%2C+Playwright%2C+and+test+harnesses.)
 
 [![Profile views](https://komarev.com/ghpvc/?username=fathirramadhan-web&label=Profile+views&color=7C3AED&style=flat-square)](https://github.com/fathirramadhan-web)
 [![GitHub followers](https://img.shields.io/github/followers/fathirramadhan-web?label=Followers&style=flat-square&color=7C3AED)](https://github.com/fathirramadhan-web?tab=followers)
@@ -14,18 +14,17 @@
 
 ## About
 
-I build AI-powered products, autonomous agent systems, QA automation platforms, and offline-first desktop and mobile software—then ship them end-to-end. My main focus as an **AI Engineer** is **agent orchestration & production AI workflows**: turning model capabilities into dependable software through structured outputs, MCP servers, multi-provider fallback, and strict validation.
+I work across **AI engineering**, **software engineering**, and **QA automation** — building AI-powered products, offline-first Rust/Flutter apps, full-stack web systems, and automated test platforms that ship reliably.
 
-My engineering work connects four areas:
-- **Applied AI & ML**: Hermes Agent orchestration, Playwright/CDP browser automation, legal RAG over 340+ Indonesian statutes, in-browser Whisper transcription, and tuned tabular ML pipelines with SHAP explainability.
-- **Systems, Desktop & Mobile**: **Rust** cores and backends paired with **Flutter** (`dart:ffi`), **Tauri 2**, and native **Android** bridges (`Kotlin`, `AccessibilityService`, `WebView/JNI`) for fast, offline-first apps.
-- **QA & Test Automation**: Rust-powered **Appium 2** mobile test automation (`TARA`), exploratory browser QA agents, and end-to-end verification harnesses.
-- **Full-Stack Web**: Next.js 16, React 19, TypeScript, FastAPI, Laravel, Supabase, and PostgreSQL.
+My work is organized around three core disciplines:
+- **AI Engineer**: Autonomous agent orchestration (Hermes Agent, MCP servers), structured output & multi-provider fallback, legal RAG over 340+ Indonesian statutes, in-browser Whisper transcription, and tuned tabular ML pipelines with SHAP explainability.
+- **Software Engineer**: Full-stack web platforms (Next.js 16, React 19, TypeScript, FastAPI, Laravel, Supabase, PostgreSQL) alongside fast, offline-first desktop and mobile software built with **Rust** cores, **Flutter** (`dart:ffi`), **Tauri 2**, and native **Android** bridges (`Kotlin`).
+- **QA Automation**: Rust-powered **Appium 2** mobile test automation (`TARA`), exploratory browser QA agents, Playwright/CDP harnesses, API testing (`Postman`), and automated verification suites (`pytest`, `Vitest`, `cargo test`), backed by industry QA experience.
 
-I care about reliability by design — fallback strategies, offline-first execution, validation at every trust boundary, and verification before release.
+I care about reliability by design — fallback strategies, offline-first execution, validation at every trust boundary, and automated verification before release.
 
 ```
-DATA → MODEL → PROMPT → AGENT / MCP → RUST CORE / API → DATABASE → MOBILE / WEB UI → QA AUTOMATION
+DATA → MODEL / AGENT → RUST CORE / API → DATABASE → MOBILE / WEB UI → QA AUTOMATION
 ```
 
 Informatics Engineering graduate from **Telkom University Purwokerto** (GPA 3.72/4.00), with internship experience in web development (**Dinas Komunikasi dan Informatika Kabupaten Cirebon**) and quality assurance (**PT Telkomsel**).
@@ -33,13 +32,11 @@ Informatics Engineering graduate from **Telkom University Purwokerto** (GPA 3.72
 ## Current Focus
 
 ```
-AI Engineer          → Structured output, prompt design, multi-provider fallback, MCP servers
-Autonomous Agents    → Hermes Agent orchestration, Playwright + CDP automation, recovery loops
-Systems & Mobile     → Rust (FFI, Tauri 2, Axum, russh), Flutter + Dart, Android (Kotlin/JNI), SQLite
-QA Automation        → Appium 2 (TARA), Playwright, pytest, Vitest, Postman API testing
-RAG & Retrieval      → Hybrid retrieval (semantic + BM25), local embeddings, grounded generation
-Machine Learning     → Tabular ML, imbalance handling, Optuna tuning, SHAP explainability, Streamlit
+AI Engineering       → Autonomous agents (Hermes Agent, MCP), structured output, multi-provider fallback
+RAG & ML             → Hybrid retrieval (semantic + BM25), Optuna tuning, SHAP explainability, Streamlit
+Software Engineering → Rust (FFI, Tauri 2, Axum, russh), Flutter + Dart, Android (Kotlin/JNI), SQLite
 Full-Stack Web       → Next.js 16 (App Router), React 19, TypeScript, FastAPI, Laravel, Supabase, PostgreSQL
+QA Automation        → Appium 2 (TARA), Playwright + CDP, pytest, Vitest, Postman API & E2E testing
 ```
 
 **Shipping / recently shipped**
@@ -83,7 +80,7 @@ Rust FFI & Android native bridges · Procedural WAV audio & custom Canvas · Opt
 
 ## Featured Projects
 
-**Systems, Mobile & Desktop**
+**Software Engineering — Mobile & Desktop**
 
 | Project | Description | Stack |
 |---|---|---|
@@ -109,7 +106,7 @@ Rust FFI & Android native bridges · Procedural WAV audio & custom Canvas · Opt
 | **TanyaNusa** | Legal RAG assistant over 340+ Indonesian statutes using hybrid retrieval (multilingual FastEmbed + BM25) and a retrieval-only fallback to reduce hallucination. | Python · FastAPI · React · FastEmbed · BM25 · OpenRouter/Ollama · Docker |
 | **Applied ML Labs** | End-to-end tabular ML pipelines for [Credit Card Fraud Detection](https://github.com/fathirramadhan-web/fraud-detection), [Jakarta House Price Prediction](https://github.com/fathirramadhan-web/house-price-prediction), [Telco Churn](https://github.com/fathirramadhan-web/telco-churn-prediction), and Dota 2 MetaPrediction with Optuna tuning, SHAP explainability, and interactive UIs. | Python · Scikit-learn · XGBoost · Optuna · SHAP · Streamlit · FastAPI |
 
-**Autonomous Agents & QA Automation**
+**QA Automation & Autonomous Agents**
 
 | Project | Description | Stack |
 |---|---|---|
@@ -119,7 +116,7 @@ Rust FFI & Android native bridges · Procedural WAV audio & custom Canvas · Opt
 | **[FindMyJob](https://github.com/fathirramadhan-web/FindMyJob)** | CV-driven job discovery and scoring automation across major Indonesian job portals with Google Sheets review sync. | Python · Playwright · pdfplumber · openpyxl |
 | **[browser-qa-agent](https://github.com/fathirramadhan-web/browser-qa-agent)** | AI agent that explores web apps in a real browser and produces consolidated QA reports with severity, reproduction steps, and screenshot evidence. | Python · Browser Automation · LLM Agents |
 
-**Full-Stack Web**
+**Software Engineering — Full-Stack Web**
 
 | Project | Description | Stack |
 |---|---|---|
@@ -133,29 +130,29 @@ Rust FFI & Android native bridges · Procedural WAV audio & custom Canvas · Opt
   <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&theme=dark" />
 </a>
 
-**AI Application**
+**AI & Machine Learning**
 
 `AI Engineer` `Hermes Agent` `RAG (Hybrid Retrieval)` `Structured Output` `Multi-Provider Fallback` `MCP Servers` `XGBoost` `Optuna` `SHAP`
 
-**Programming**
+**Software Engineering — Programming**
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=ts,js,python,rust,kotlin,php,dart,mysql&theme=dark" />
 </a>
 
-**Backend, Desktop & Mobile**
+**Software Engineering — Backend, Mobile & Desktop**
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=nextjs,fastapi,laravel,nodejs,tauri,flutter,postgres,supabase,prisma,sqlite&theme=dark" />
 </a>
 
-**Frontend**
+**Software Engineering — Frontend**
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,html,css&theme=dark" />
 </a>
 
-**Agents, Automation & QA**
+**QA Automation, Agents & API**
 
 <p>
   <a href="https://github.com/NousResearch/hermes-agent">
