@@ -1,8 +1,8 @@
 # Fathir Hidayah Ramadhan
 
-**AI Engineer • Autonomous Agents • Full-Stack Development**
+**AI Engineer • Rust & Flutter Systems • QA Automation • Full-Stack Development**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=820&lines=Building+AI-powered+products+that+ship.;AI+engineering%2C+RAG%2C+and+autonomous+agents.;Production-grade+full-stack+systems+in+Next.js+%2B+Python.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=7C3AED&center=true&vCenter=true&width=820&lines=Building+AI-powered+products+that+ship.;AI+engineering%2C+RAG%2C+and+autonomous+agents.;Rust+native+cores%2C+Flutter+apps%2C+and+QA+automation.)
 
 [![Profile views](https://komarev.com/ghpvc/?username=fathirramadhan-web&label=Profile+views&color=7C3AED&style=flat-square)](https://github.com/fathirramadhan-web)
 [![GitHub followers](https://img.shields.io/github/followers/fathirramadhan-web?label=Followers&style=flat-square&color=7C3AED)](https://github.com/fathirramadhan-web?tab=followers)
@@ -14,35 +14,42 @@
 
 ## About
 
-I build AI-powered products, autonomous agent systems, and fast offline-first software, then ship them as real, production-grade applications. My main focus as an **AI Engineer** is **agent orchestration & production AI workflows** — turning language-model capabilities into reliable tools through structured output, MCP servers, multi-provider fallback, and strict validation.
+I build AI-powered products, autonomous agent systems, QA automation platforms, and offline-first desktop and mobile software—then ship them end-to-end. My main focus as an **AI Engineer** is **agent orchestration & production AI workflows**: turning model capabilities into dependable software through structured outputs, MCP servers, multi-provider fallback, and strict validation.
 
-My work spans three connected areas: **applied AI & ML** (Hermes Agent orchestration, Playwright/CDP browser automation, legal RAG over 340+ Indonesian statutes, in-browser Whisper transcription, and tuned tabular ML pipelines with SHAP explainability), **full-stack web engineering** (Next.js, React, FastAPI, Laravel, Supabase, PostgreSQL), and **systems / native apps** (**Rust** backends and cores with Tauri 2, Flutter FFI, and Android native bridges).
+My engineering work connects four areas:
+- **Applied AI & ML**: Hermes Agent orchestration, Playwright/CDP browser automation, legal RAG over 340+ Indonesian statutes, in-browser Whisper transcription, and tuned tabular ML pipelines with SHAP explainability.
+- **Systems, Desktop & Mobile**: **Rust** cores and backends paired with **Flutter** (`dart:ffi`), **Tauri 2**, and native **Android** bridges (`Kotlin`, `AccessibilityService`, `WebView/JNI`) for fast, offline-first apps.
+- **QA & Test Automation**: Rust-powered **Appium 2** mobile test automation (`TARA`), exploratory browser QA agents, and end-to-end verification harnesses.
+- **Full-Stack Web**: Next.js 16, React 19, TypeScript, FastAPI, Laravel, Supabase, and PostgreSQL.
 
-I care about reliability by design — fallback strategies, offline-first execution, validation at every trust boundary, and verification before output. A model is only useful once it runs inside a real system: an API, a local core, a database, or a desktop/mobile workflow.
+I care about reliability by design — fallback strategies, offline-first execution, validation at every trust boundary, and verification before release.
 
 ```
-DATA → MODEL → PROMPT → AGENT / MCP → API / RUST CORE → DATABASE → FRONTEND → DEPLOYMENT
+DATA → MODEL → PROMPT → AGENT / MCP → RUST CORE / API → DATABASE → MOBILE / WEB UI → QA AUTOMATION
 ```
 
-I am a recent Informatics Engineering graduate from **Telkom University Purwokerto** (GPA 3.72/4.00), with internship experience in web development (**Dinas Komunikasi dan Informatika Kabupaten Cirebon**) and quality assurance (**PT Telkomsel**).
+Informatics Engineering graduate from **Telkom University Purwokerto** (GPA 3.72/4.00), with internship experience in web development (**Dinas Komunikasi dan Informatika Kabupaten Cirebon**) and quality assurance (**PT Telkomsel**).
 
 ## Current Focus
 
 ```
 AI Engineer          → Structured output, prompt design, multi-provider fallback, MCP servers
 Autonomous Agents    → Hermes Agent orchestration, Playwright + CDP automation, recovery loops
-Systems & Native     → Rust (Tauri 2, Axum, russh, FFI), Flutter + Rust FFI, Android (Kotlin/JNI), SQLite
+Systems & Mobile     → Rust (FFI, Tauri 2, Axum, russh), Flutter + Dart, Android (Kotlin/JNI), SQLite
+QA Automation        → Appium 2 (TARA), Playwright, pytest, Vitest, Postman API testing
 RAG & Retrieval      → Hybrid retrieval (semantic + BM25), local embeddings, grounded generation
 Machine Learning     → Tabular ML, imbalance handling, Optuna tuning, SHAP explainability, Streamlit
-Full-Stack Web       → Next.js (App Router), React, TypeScript, FastAPI, Laravel, Supabase, PostgreSQL
-Deployment & QA      → Docker, Vercel, GitHub Actions, Postman API testing, Playwright / pytest
+Full-Stack Web       → Next.js 16 (App Router), React 19, TypeScript, FastAPI, Laravel, Supabase, PostgreSQL
 ```
 
 **Shipping / recently shipped**
 
 ```
+Kapibrew         — Cozy offline Pomodoro, matcha bakery & 2.5D room studio (Flutter + Rust FFI)
+SakuLink         — Offline link pocket, collection organizer & desk companion (Flutter + Rust FFI)
 Rameen           — Offline Japanese & JLPT (N5–N1) mastery app + AI roleplay (Flutter + Rust FFI)
 Moneyku          — Offline personal, couple & business finance app + Moku AI (Flutter + Rust FFI)
+TARA             — Rust-powered Appium 2 Android test automation command center & CLI
 Unscroll         — Offline Android doomscroll blocker (Rust FFI, Flutter, Kotlin AccessibilityService)
 Pdfin            — Offline PDF & image studio with 30 tools (Rust Axum + Android WebView/JNI)
 VERA             — Offline-first vehicle assistant + Motto AI (Flutter, Rust SQLite FFI, ML Kit OCR)
@@ -56,54 +63,57 @@ SubLive          — Client-side PWA subtitle generator running Whisper directly
 Frenbot          — Smartfren account manager via Telegram Bot, terminal CLI & MCP server
 FindMyJob        — CV-driven job discovery & Google Sheets pipeline automation
 ML Lab Suite     — Fraud detection, Jakarta house price & telco churn (Optuna, XGBoost, Streamlit)
-TanyaNusa        — Indonesian legal RAG over 340+ statutes with hybrid retrieval
 Latview/Gaskarir — AI career platform: CV builder, mock interview, assessment, tracker
+TanyaNusa        — Indonesian legal RAG over 340+ statutes with hybrid retrieval
 ```
 
 ## Technical Maturity
 
 ```
 CORE
-Python · TypeScript · Rust · Next.js · React · Machine Learning (Scikit-learn, XGBoost)
+Python · TypeScript · Rust · Flutter / Dart · Next.js · React · Machine Learning (Scikit-learn, XGBoost)
 
 APPLIED
-AI Engineer · Hermes Agent · RAG (Hybrid Retrieval) · Autonomous Agents · MCP Servers
-FastAPI · Tauri 2 · Flutter / Dart · Kotlin (Android) · Laravel · Supabase · PostgreSQL · SQLite · Playwright · FFmpeg
+AI Engineer · Hermes Agent · RAG (Hybrid Retrieval) · Autonomous Agents · MCP Servers · Appium 2
+FastAPI · Tauri 2 · Kotlin (Android) · Laravel · Supabase · PostgreSQL · SQLite · Playwright · FFmpeg
 
 DEVELOPING
-Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructure · Agent orchestration
+Rust FFI & Android native bridges · Procedural WAV audio & custom Canvas · Optuna & ML serving · Agent orchestration
 ```
 
 ## Featured Projects
 
-**Systems, Desktop & Mobile**
+**Systems, Mobile & Desktop**
 
 | Project | Description | Stack |
 |---|---|---|
+| **[Kapibrew](https://github.com/fathirramadhan-web/kapibrew)** | Offline-first cozy Pomodoro timer, matcha bakery companion, and 2.5D room studio featuring native Kotlin Deep Focus app guard, Rust procedural ambient WAV mixer, and focus analytics heatmaps. | Flutter · Dart · Rust (FFI) · Kotlin (UsageStats) |
+| **[SakuLink](https://github.com/fathirramadhan-web/sakulink)** | Offline-first personal link organizer and interactive cozy desk companion with canonical URL deduplication, HTML/OpenGraph metadata scraper, 6 room scenes, and JSON backup/restore. | Flutter · Dart · Rust (FFI) |
 | **[Rameen](https://github.com/fathirramadhan-web/Rameen)** | Offline-first Japanese & JLPT (N5–N1) mastery app featuring Rust SM-2 spaced repetition, cross-script fuzzy search, 180-point mock exams, arcade games, and AI roleplay tutor (offline Rust evaluator + Gemini). | Flutter · Dart · Rust (FFI) · Gemini |
 | **[Moneyku](https://github.com/fathirramadhan-web/Moneyku)** | Offline-first cross-platform finance tracker for personal, couple, and business workspaces with 5-tab reports, receipt OCR text parsing, streaks/badges, and offline Moku AI. | Flutter · Dart · Rust (FFI) |
 | **[Unscroll](https://github.com/fathirramadhan-web/unscroll)** | 100% offline Android doomscroll blocker detecting short-form video feeds (Reels, TikTok, Shorts, X) with on-device SHA-256 deduplication, mood engine, check-in, and hard-block modes. | Rust (FFI) · Flutter · Riverpod · Kotlin (AccessibilityService) |
 | **[Pdfin](https://github.com/fathirramadhan-web/Pdfin)** | Offline PDF & image studio for Android and desktop web featuring 30 integrated tools (merge, split, compress, edit, sign, OCR, Office/MD conversion), built-in viewer, and IndexedDB vault. | Rust (Axum, Tokio, lopdf, hayro) · Android WebView/JNI · JavaScript |
 | **[VERA](https://github.com/fathirramadhan-web/vera)** | Offline-first vehicle expense, maintenance & reminder assistant with receipt/QR OCR, local + optional OpenRouter `:free` AI assistant (Motto), and ZIP/CSV backup. | Flutter · Dart · Rust (SQLite FFI) · ML Kit OCR |
+| **[Sepurku](https://github.com/fathirramadhan-web/Sepurku)** | Indonesian rail travel assistant for KRL Commuter Line & Intercity GAPEKA 2026 featuring route ranking, interactive maps, GPS *Anti-Bablas* arrival alerts (TTS/notifications), and a native Rust FFI core. | Flutter · Dart · Rust (FFI) · Supabase |
 | **[RINA](https://github.com/fathirramadhan-web/rina)** | Cross-platform desktop SSH client with multi-tab PTY terminal, SFTP, encrypted credential vault, and optional E2E self-hosted sync server. | Rust · Tauri 2 · russh · Axum · SQLite · React 19 · TypeScript · xterm.js |
 | **[MIRA](https://github.com/fathirramadhan-web/MIRA)** | Free, offline-first Windows desktop app turning PDFs, Office docs, scans (bundled Tesseract OCR), audio, and YouTube links into editable Markdown and mind maps. | Python · MarkItDown · Tesseract OCR · Docling · PyInstaller |
-| **[Sepurku](https://github.com/fathirramadhan-web/Sepurku)** | Indonesian rail travel assistant for KRL Commuter Line & Intercity GAPEKA 2026 featuring route ranking, interactive maps, GPS *Anti-Bablas* arrival alerts (TTS/notifications), and a native Rust FFI core. | Flutter · Dart · Rust (FFI) · Supabase |
 
 **AI Engineer & Machine Learning**
 
 | Project | Description | Stack |
 |---|---|---|
 | **[AVIA](https://github.com/fathirramadhan-web/avia)** | AI affiliate video intelligence & production studio automating 15-point product research, script generation, Indonesian TTS, and modular 9:16 video rendering with human-in-the-loop approval. | Rust (Axum, Tokio, SQLx) · PostgreSQL · Remotion v4 · FFmpeg · OpenRouter / Gemini |
+| **[Latview / Gaskarir](https://github.com/fathirramadhan-web/Gaskarir)** | AI career platform: CV builder & LaTeX/DOCX/PDF export, mock interviews with TTS, skill assessments, and job tracker with OpenRouter/Gemini fallback, Redis rate limiting, and Zod validation. | Next.js 16 · React 19 · TypeScript · Supabase · OpenRouter · Gemini · Zod |
 | **[Clipperin](https://github.com/fathirramadhan-web/clipperin)** | Local AI video clipping studio & media downloader for YouTube, Reels, and TikTok with Whisper transcription, LLM moment ranking, auto-subtitles, and an MCP server. | Python · FastAPI · Whisper · OpenAI / Gemini · FFmpeg · yt-dlp · MCP |
 | **[SubLive](https://github.com/fathirramadhan-web/SubLive)** | Client-side progressive web app that generates `.srt` subtitles from video files or browser tab audio directly on-device via Web Workers — zero backend, zero API key. | JavaScript · PWA · Whisper (transformers.js) · Web Workers |
-| **Latview / Gaskarir** | AI career platform: CV builder, mock interview with text-to-speech, skill assessment, and application tracking with multi-provider LLM fallback and Zod-validated API routes. | Next.js 16 · React 19 · TypeScript · Supabase · Gemini · OpenAI · Zod |
 | **TanyaNusa** | Legal RAG assistant over 340+ Indonesian statutes using hybrid retrieval (multilingual FastEmbed + BM25) and a retrieval-only fallback to reduce hallucination. | Python · FastAPI · React · FastEmbed · BM25 · OpenRouter/Ollama · Docker |
 | **Applied ML Labs** | End-to-end tabular ML pipelines for [Credit Card Fraud Detection](https://github.com/fathirramadhan-web/fraud-detection), [Jakarta House Price Prediction](https://github.com/fathirramadhan-web/house-price-prediction), [Telco Churn](https://github.com/fathirramadhan-web/telco-churn-prediction), and Dota 2 MetaPrediction with Optuna tuning, SHAP explainability, and interactive UIs. | Python · Scikit-learn · XGBoost · Optuna · SHAP · Streamlit · FastAPI |
 
-**Autonomous Agents & Automation**
+**Autonomous Agents & QA Automation**
 
 | Project | Description | Stack |
 |---|---|---|
+| **[TARA](https://github.com/fathirramadhan-web/Tara)** | *Test Android Releases Automatically* — Rust-powered Appium 2 mobile automation command center & CLI with live XML/WebView element inspector, Virtual Android Simulator, parallel runs, and HTML/JUnit/Allure reports. | Rust · Tokio · Axum · SQLite · Appium 2 · ADB · React 19 · Tailwind |
 | **[DEWI](https://github.com/fathirramadhan-web/DEWI)** | Windows-native Playwright + CDP screencast engine for recording narrated web app walkthroughs with smooth cursor motion, dynamic zoom, shortcut hints, and offline SAPI voice-over. | TypeScript · Node.js · Playwright · CDP · FFmpeg |
 | **[Frenbot](https://github.com/fathirramadhan-web/frenbot)** | Multi-mode Smartfren account manager (Telegram Bot, Terminal CLI, and MCP Server) featuring OTP session caching, quota analytics, QRIS/pulsa purchase, and auto-renewal. | Python · Telegram Bot · MCP · CLI |
 | **[FindMyJob](https://github.com/fathirramadhan-web/FindMyJob)** | CV-driven job discovery and scoring automation across major Indonesian job portals with Google Sheets review sync. | Python · Playwright · pdfplumber · openpyxl |
@@ -113,7 +123,7 @@ Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructur
 
 | Project | Description | Stack |
 |---|---|---|
-| **Aksaraku** | Medium-style poetry and writing platform with an animated GSAP landing page, reader accounts, and admin dashboard. | Next.js App Router · React 19 · TypeScript · GSAP |
+| **[Aksaraku](https://github.com/fathirramadhan-web/Aksaraku)** | Medium-style poetry and writing platform with an animated GSAP landing page, reader accounts, and admin dashboard. | Next.js App Router · React 19 · TypeScript · GSAP |
 | **[SIMASET](https://github.com/fathirramadhan-web/Simaset)** | Asset management system for a government office — digitizes the full asset borrowing cycle with multi-role access, Excel import/export, and a statistics dashboard. | Laravel 10 · MySQL · PHPSpreadsheet |
 | **[Persona 5 Portfolio](https://github.com/fathirramadhan-web/portfolio)** | Persona 5 menu-inspired personal portfolio website built with vanilla MVC architecture and dynamic GitHub repository feed. | HTML · CSS · JavaScript |
 
@@ -145,7 +155,7 @@ Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructur
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,js,html,css&theme=dark" />
 </a>
 
-**Agents, Automation & API**
+**Agents, Automation & QA**
 
 <p>
   <a href="https://github.com/NousResearch/hermes-agent">
@@ -156,7 +166,7 @@ Rust FFI & Android native bridges · Optuna & ML serving · Vector infrastructur
   </a>
 </p>
 
-`Hermes Agent` `MCP` `Playwright` `CDP` `Postman` `pytest` `git worktrees` `FFmpeg`
+`Hermes Agent` `MCP` `Appium 2` `Playwright` `CDP` `Postman` `pytest` `Vitest` `git worktrees` `FFmpeg`
 
 **DevOps / Deployment**
 
@@ -174,11 +184,11 @@ Performed manual testing on internal digital products, designing and executing t
 
 ## Goals
 
-- Ship autonomous agents (Hermes Agent, MCP toolchains, browser QA) that operate safely on real repositories and workflows
-- Build fast, offline-first desktop and mobile software combining Rust cores with modern UIs
-- Deepen RAG infrastructure: better chunking, hybrid retrieval, and citation grounding
-- Move from model experimentation to reproducible, tuned, and monitored ML deployment pipelines
-- Build AI products that stay functional under provider degradation or offline environments
+- Ship autonomous agents (Hermes Agent, MCP toolchains, browser & mobile QA) that operate safely on real repositories and apps
+- Build fast, offline-first desktop and mobile software combining native Rust FFI cores with Flutter and Kotlin bridges
+- Advance mobile & web QA automation with Rust-powered tooling (`TARA`), deterministic test harnesses, and CI reporting
+- Deepen RAG infrastructure and reproducible ML pipelines from Optuna tuning to monitored serving
+- Engineer AI products that stay dependable under provider degradation or offline environments
 
 ## Support My Work
 
